@@ -1,0 +1,161 @@
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f2f2f2;
+}
+
+header {
+    background-color: #fff;
+    padding: 1rem;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.logo img {
+    max-width: 80px;
+}
+
+.logo div {
+    text-align: left;
+}
+
+.logo h1 {
+    margin: 0;
+    font-size: 1.2rem;
+    color: #333;
+}
+
+.logo p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+nav {
+    background-color: #343a40;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+nav ul li {
+    position: relative;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    display: block;
+    padding: 1rem;
+    border-bottom: 1px solid #495057;
+}
+
+nav ul li a:hover {
+    background-color: #495057;
+}
+
+.dropdown-menu {
+    display: none;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    background-color: #495057;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+main {
+    padding: 1rem;
+}
+
+.search-container {
+    display: flex;
+    margin-bottom: 1rem;
+}
+
+.search-container input {
+    flex-grow: 1;
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+}
+
+.search-container button {
+    padding: 0.5rem 1rem;
+    border: none;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+}
+
+.table-container {
+    overflow-x: auto;
+    background-color: #fff;
+    padding: 1rem;
+    border: 1px solid #ddd;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 0.75rem;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+th {
+    background-color: #e9ecef;
+}
+
+footer {
+    background-color: #343a40;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 1rem;
+    font-size: 0.8rem;
+}
+
+@media (min-width: 768px) {
+    .logo {
+        justify-content: flex-start;
+    }
+
+    nav ul {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    nav ul li {
+        border-bottom: none;
+    }
+
+    nav ul li a {
+        border-bottom: none;
+    }
+
+    .dropdown-menu {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        min-width: 200px;
+        z-index: 1000;
+    }
+}
