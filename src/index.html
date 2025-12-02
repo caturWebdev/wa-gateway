@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Informasi Penelusuran Perkara</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="https://sipp.pn-muaro.go.id/resources/img/logo.png" alt="Logo">
+            <div>
+                <h1>Sistem Informasi Penelusuran Perkara</h1>
+                <p>PENGADILAN NEGERI MUARO</p>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#">Beranda</a></li>
+                <li class="dropdown">
+                    <a href="#">Perdata Umum</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#">Perdata Gugatan</a></li>
+                        <li><a href="#">Perdata Gugatan Sederhana</a></li>
+                        <li><a href="#">Perdata Gugatan Bantahan</a></li>
+                        <li><a href="#">Perdata Permohonan</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#">Perdata Khusus</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#">Hak Kekayaan Intelektual (HKI)</a></li>
+                        <li><a href="#">Kepailitan & PKPU</a></li>
+                        <li><a href="#">Pengadilan Hubungan Industrial (PHI)</a></li>
+                        <li><a href="#">KPPU</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#">Pidana</a>
+                     <ul class="dropdown-menu">
+                        <li><a href="#">Pidana Biasa</a></li>
+                        <li><a href="#">Pidana Singkat</a></li>
+                        <li><a href="#">Pidana Cepat</a></li>
+                        <li><a href="#">Pidana Pra Peradilan</a></li>
+                        <li><a href="#">Perkara Lalu Lintas</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#">Pidana Khusus</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#">Pidana Anak</a></li>
+                        <li><a href="#">Tindak Pidana Korupsi</a></li>
+                        <li><a href="#">Pidana Perikanan</a></li>
+                        <li><a href="#">Hak Asasi Manusia</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">Jadwal Sidang</a></li>
+                 <li class="dropdown">
+                    <a href="#">Laporan</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#">Statistik Perkara</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#">Delegasi</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#">Delegasi Keluar</a></li>
+                        <li><a href="#">Delegasi Masuk</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="search-container">
+            <input type="text" placeholder="Cari...">
+            <button>Cari</button>
+        </div>
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Nomor Perkara</th>
+                        <th>Tanggal Register</th>
+                        <th>Klasifikasi Perkara</th>
+                        <th>Para Pihak</th>
+                        <th>Status Perkara</th>
+                        <th>Lama Proses</th>
+                        <th>Link</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>116/Pid.Sus/2025/PN Mrj</td>
+                        <td>28 Nov 2025</td>
+                        <td>Narkotika</td>
+                        <td>Penuntut Umum:Teguh Ghifari S.H<br>Terdakwa:ABDUR RAHMAN Z Pgl LEDONG Bin ZAINAL AHMAD</td>
+                        <td>Sidang pertama</td>
+                        <td>4 Hari</td>
+                        <td><a href="#">detil</a></td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>24/Pid.C/2025/PN Mrj</td>
+                        <td>27 Nov 2025</td>
+                        <td>Penghinaan</td>
+                        <td>Penyidik Atas Kuasa PU:BRIPKA. PARDIAMAN SIMARMATA<br>Terdakwa:DODO ERINALDI Pgl DODO Bin M RUSID</td>
+                        <td>Minutasi</td>
+                        <td>1 Hari</td>
+                        <td><a href="#">detil</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+    <footer>
+        <p>Hak Cipta © Mahkamah Agung Republik Indonesia 2025 SIPP Lokal Versi 6.0.1</p>
+    </footer>
+</body>
+</html>
